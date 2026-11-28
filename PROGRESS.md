@@ -1,5 +1,6 @@
 # Progress
 
+- [ ] 00 python warm-up
 - [ ] 01 first call
 - [ ] 02 tools
 - [ ] 03 agent loop

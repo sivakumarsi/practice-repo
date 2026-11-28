@@ -9,7 +9,7 @@ Claude.
 ```bash
 pip install -r requirements.txt
 export ANTHROPIC_API_KEY=...        # only needed for the "live" steps
-pytest modules/01_first_call        # tests YOUR exercise (fails until you do it)
+pytest modules/00_python_warmup -x   # start here if Python feels shaky
 SOLUTION=1 pytest                   # sanity check: all reference solutions pass
 ```
 Live runs use `claude-opus-5-5` by default; override with `AGENTLAB_MODEL=...`.
@@ -17,6 +17,7 @@ Live runs use `claude-opus-5-5` by default; override with `AGENTLAB_MODEL=...`.
 ## Path
 | # | Module | You build | Core idea |
 |---|---|---|---|
+| 00 | [Python warm-up](modules/00_python_warmup) | tiny functions, loops, dicts, a class | just the Python this course uses |
 | 01 | [First call](modules/01_first_call) | a stateful chat over a stateless API | messages, content blocks, `stop_reason` |
 | 02 | [Tools](modules/02_tools) | tool schemas + a safe dispatcher | the tool_use → tool_result contract |
 | 03 | [**Agent loop**](modules/03_agent_loop) | the loop itself | an agent = LLM + tools + loop |
